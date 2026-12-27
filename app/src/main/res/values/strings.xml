@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Su Sayacı</string>
+    <string name="widget_description">Günlük içilen su bardak sayısını takip et (+ / −)</string>
+</resources>
